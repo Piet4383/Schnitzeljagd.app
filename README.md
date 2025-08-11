@@ -1,8 +1,8 @@
-# Schnitzeljagd-Generator (MVP)
+# Schnitzeljagd.app – Generator (Next.js + PDF Export)
+- Live-Ready für **Vercel**
+- Client-seitiger **PDF-Export** via `html2canvas` + `jspdf`
 
-Next.js + Tailwind. Deploy auf **Vercel**.
-
-## Lokaler Start
+## Start lokal
 ```bash
 npm install
 npm run dev
@@ -10,11 +10,9 @@ npm run dev
 
 ## Deploy (Vercel)
 1. Repo zu GitHub pushen
-2. Auf vercel.com → New Project → Repo wählen → Deploy
+2. vercel.com → New Project → Repo wählen → Deploy
 
-## Nächste Schritte (Pro-Features)
-- QR-Codes pro Hinweis
-- PDF-Export mit Layout
-- Eigene Rätsel-Bibliothek
-- Mehrsprachigkeit (DE/EN)
-- Stripe/Paddle für Abo (4,99 €/Monat)
+## Nächste Schritte
+- Branding/Logo
+- Pro-Features togglen (QR, Custom Templates)
+- Stripe/Paddle integrieren
